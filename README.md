@@ -233,8 +233,8 @@ status: ✅ កំពុងដំណើរការ
 🎵 ចង្វាម Lo-fi និងសំឡេងកង្ហារកុំព្យូទ័រយួរដៃកំពុងបង្វឹកម៉ូដែល
 ```
 <!-- YOUTUBE:START -->
-<a href="https://www.youtube.com/watch?v=GK0cNXopYDs&list=PLLKtzYG4mEMLajJa5d59vLcig6oRfXgd6">
-  <img src="https://img.youtube.com/vi/GK0cNXopYDs/maxresdefault.jpg" width="700" alt="LOVE is SEA-Nakanoまる【Official Music Video】">
+<a href="https://www.youtube.com/watch?v=DCsLgtVF9Lo&list=PLLKtzYG4mEMLajJa5d59vLcig6oRfXgd6">
+  <img src="https://img.youtube.com/vi/DCsLgtVF9Lo/maxresdefault.jpg" width="700" alt="T.O.P - &quot;STENDHAL SYNDROME (연극이 끝나고 난 뒤)&quot; MV">
 </a>
 <!-- YOUTUBE:END -->
 
