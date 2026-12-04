@@ -233,8 +233,8 @@ status: ✅ កំពុងដំណើរការ
 🎵 ចង្វាម Lo-fi និងសំឡេងកង្ហារកុំព្យូទ័រយួរដៃកំពុងបង្វឹកម៉ូដែល
 ```
 <!-- YOUTUBE:START -->
-<a href="https://www.youtube.com/watch?v=autYD0zPnDQ&list=PLLKtzYG4mEMLajJa5d59vLcig6oRfXgd6">
-  <img src="https://img.youtube.com/vi/autYD0zPnDQ/maxresdefault.jpg" width="700" alt="[SMTM12] LEE YOUNG JI WINNER CYPHER (래퍼 공개 모집 ~9/26)">
+<a href="https://www.youtube.com/watch?v=MPFEEH4qxUA&list=PLLKtzYG4mEMLajJa5d59vLcig6oRfXgd6">
+  <img src="https://img.youtube.com/vi/MPFEEH4qxUA/maxresdefault.jpg" width="700" alt="King Kenny - Don&#x27;t Let Me Down (Official Video)">
 </a>
 <!-- YOUTUBE:END -->
 
