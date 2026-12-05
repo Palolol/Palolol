@@ -233,8 +233,8 @@ status: ✅ កំពុងដំណើរការ
 🎵 ចង្វាម Lo-fi និងសំឡេងកង្ហារកុំព្យូទ័រយួរដៃកំពុងបង្វឹកម៉ូដែល
 ```
 <!-- YOUTUBE:START -->
-<a href="https://www.youtube.com/watch?v=MPFEEH4qxUA&list=PLLKtzYG4mEMLajJa5d59vLcig6oRfXgd6">
-  <img src="https://img.youtube.com/vi/MPFEEH4qxUA/maxresdefault.jpg" width="700" alt="King Kenny - Don&#x27;t Let Me Down (Official Video)">
+<a href="https://www.youtube.com/watch?v=aiCMXJ4zKWA&list=PLLKtzYG4mEMLajJa5d59vLcig6oRfXgd6">
+  <img src="https://img.youtube.com/vi/aiCMXJ4zKWA/maxresdefault.jpg" width="700" alt="アニメ『怪獣８号』ノンクレジットED｜OneRepublic「Nobody」｜毎週土曜23時～放送・配信">
 </a>
 <!-- YOUTUBE:END -->
 
