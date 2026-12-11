@@ -233,8 +233,8 @@ status: ✅ កំពុងដំណើរការ
 🎵 ចង្វាម Lo-fi និងសំឡេងកង្ហារកុំព្យូទ័រយួរដៃកំពុងបង្វឹកម៉ូដែល
 ```
 <!-- YOUTUBE:START -->
-<a href="https://www.youtube.com/watch?v=XVQzPMIS2uI&list=PLLKtzYG4mEMLajJa5d59vLcig6oRfXgd6">
-  <img src="https://img.youtube.com/vi/XVQzPMIS2uI/maxresdefault.jpg" width="700" alt="Smallworld Smallband - 2x5 (Official Audio)">
+<a href="https://www.youtube.com/watch?v=vC5ZsGQ5WQc&list=PLLKtzYG4mEMLajJa5d59vLcig6oRfXgd6">
+  <img src="https://img.youtube.com/vi/vC5ZsGQ5WQc/maxresdefault.jpg" width="700" alt="&quot;요랬는데 요래됐슴당&quot; 이영지(a.k.a. 괄괄이) 본업 모먼트 | #고등래퍼3 #쇼미더머니11 무대 모음">
 </a>
 <!-- YOUTUBE:END -->
 
